@@ -2,16 +2,18 @@ body{
     color: white;
     padding: 0px;
     margin: 0px;
+	background-color: #E0FFFF
 }
 html{
     scroll-behavior: smooth;
 }
+/* INFO PAGE CSS */
 
 .infoH1 {
-    margin: 0;                 
+	margin: 0;                 
     padding: 20px;            
-    border-bottom: 3px solid #000; 
-    text-align: left;        
+    border-bottom: 3px solid #000;	
+    text-align: center;        
     width: 100%;
     color: white;
 	font-family: Arial;
@@ -19,7 +21,25 @@ html{
 }
 
 .infoH2 {
-    text-align: center;        
+    text-align: left;        
+    color: black;
+	font-family: Calibri;
+	font-size: 25px;
+    padding-left: 15px;
+    padding-top: 20px;
+}
+
+.infoH2P2 {
+    margin-left: 85%;     
+    color: black;
+	font-family: Calibri;
+	font-size: 25px;
+    padding-left: 15px;
+    padding-top: 20px;
+}
+
+.infoH2P3 {
+    margin-left: 43%;     
     color: black;
 	font-family: Calibri;
 	font-size: 25px;
@@ -28,31 +48,92 @@ html{
 }
 
 .textBoxInfo {
-	width: 50%;
-	margin: 0 auto;
-	height: 280px;
-	border: 2px solid #000;
+	width: 60%;
+	/* margin: 0 auto; */
+	display: flex;
+    justify-content: flex-start;
+	height: 250px;
 	padding: 10px;
-	text-align: center;
+	text-align: left;
 	background-color: #808080;
-	background-size: fill;
 	border: 10px solid black;
 	font-size: 23px;
 	font-family: Helvetica;
-	text-wrap;
+	overflow-wrap: break-word;
 	}
 	
 .textBoxInfo2 {
+	
+    width: 50%;
+    float: right;
+	height: 230px;
+	border: 2px solid #000;
+	padding: 10px;
+	text-align: right;
+	background-color: #808080;
+	border: 10px solid black;
+	font-size: 23px;
+	font-family: Helvetica;
+	overflow-wrap: break-word;
+	margin-bottom: 50px;
+	}
+	
+.textBoxInfo3 {
 	width: 50%;
 	margin: 0 auto;
-	height: 230px;
+	height: 130px;
 	border: 2px solid #000;
 	padding: 10px;
 	text-align: center;
 	background-color: #808080;
-	background-size: fill;
 	border: 10px solid black;
 	font-size: 23px;
 	font-family: Helvetica;
-	text-wrap;
-	}
+	overflow-wrap: break-word;
+	}	
+	
+.textBoxInfo4 {
+	width: 50%;
+	margin: 0 auto;
+	height: 260px;
+	border: 2px solid #000;
+	padding: 10px;
+	text-align: center;
+	background-color: #808080;
+	border: 10px solid black;
+	font-size: 23px;
+	font-family: Helvetica;
+	overflow-wrap: break-word;
+	}	
+	
+.imgInfo1 {
+	text-align: center;
+	border: 20px solid transparent;
+	
+}
+
+.aboutImage img {
+    float: right;
+	width: 500px;
+	height: 300px;
+}
+
+.aboutImage2 img {
+    float: left;
+	width: 650px;
+	height: 260px;
+}
+
+.footerContainerInfo{
+    background-color: black;
+	margin: 0;                 
+    padding: 20px;            
+    border-bottom: 3px solid #000;	
+    text-align: left;        
+    width: 100%;
+    color: white;
+	font-family: Arial;
+	background-color: black;
+       }
+	   
+/* END OF INFO PAGE CSS */
