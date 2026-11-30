@@ -1,8 +1,9 @@
 /* CSS FOR BODY */
 body{
-    color: white;
+	color: white;
     padding: 0px;
     margin: 0px;
+	overflow-x: hidden; 
 	background-color: #E0FFFF;
 }
 html{
@@ -11,6 +12,84 @@ html{
 
 /* HOME PAGE CSS */
 
+/* NAVIGATION BAR */
+/* Creates navigation bar at the top of the page where the height, width, colour and alignment is adjusted. Justify-content is used to align the items in the container and flex-start is used to line items at the start of the container */
+ .navBar {
+	color: black;    
+    width: 100%;
+    height: 85px;
+    background-color: white;
+    display: flex;
+    align-items: center;
+    justify-content: flex-start;
+}
+
+/* Navigation bar container for links inside */
+.navBarButtonsContainer {
+    display: flex;
+    align-items: center;
+    gap: 30px;     
+    padding-left: 20px;
+	text-decoration: none;
+}
+
+/* Creates buttons for the navigation bar */
+.navBarButtons {
+     font-size: 40px;
+     color: black;
+     cursor: pointer;
+        }
+
+/* Hover property where text will be black if you hover the mouse over it (and the text will not be underlined) */
+.navBarButtons:hover{
+	 color: black;
+	 text-decoration: none;
+        }
+
+/* The text changes to grey after visiting a page at least once */
+.navBarButtons:visited {
+    color: gray;       
+	text-decoration: none;
+}
+
+/* The text is blue when the link is active */
+.navBarButtons:active {
+    color: blue;       
+	text-decoration: none;
+}
+
+.homepageContainer {
+    display: flex;
+    height: 100vh; /* full screen height */
+}
+
+.homepageLeft {
+    width: 50%;
+    background-color: #E0FFFF;
+	display: flex;
+    align-items: center;
+    width: 100%;
+    gap: 30px;
+}
+
+.homepageLeft img {
+    width: 80%;
+    height: 100%;
+    display: block;
+}
+
+.homepageRight {
+    width: 50%;
+    background-color: #E0FFFF;
+	text-align: left;
+	color: #152238;
+	font-size: 35px;
+}
+
+.homepageRight p {
+	color: navy;
+	font-size: 25px;
+}
 
 /* END OF HOME PAGE CSS */
 
@@ -96,7 +175,7 @@ html{
 	margin-bottom: 50px;
 	}
 
-/* Creates a text box which contains informative text. It is aligned to the centre of the page with a border. It is the same colour and style as textBoxInfo and textBoxInfo2 */
+/* Creates a text box which contains informative text. It is aligned to the center of the page with a border. It is the same colour and style as textBoxInfo and textBoxInfo2 */
 .textBoxInfo3 {
 	width: 50%;
 	margin: 0 auto;
@@ -147,7 +226,7 @@ html{
 	height: 260px;
 }
 
-/* Adds a footer to the page which is positioned on the bottom which displays simple text. It has a black background and is similar to the box at the top of the page. */
+/* Adds a footer to the page which is positioned on the bottom which displays simple text. It is a black background and is similar to the box at the top of the page. */
 .footerContainerInfo{
     background-color: black;
 	margin: 0;                 
