@@ -28,3 +28,8 @@ CREATE TABLE OrderItems (
     FOREIGN KEY (OrderId) REFERENCES Orders(OrderId),
     FOREIGN KEY (ItemId) REFERENCES Items(id)
 );
+
+INSERT INTO Customer (Name, Email) VALUES ('Test User', 'test@example.com');
+INSERT INTO Items (name, price) VALUES ('Bananas', 1.99), ('Apples', 2.49);
+INSERT INTO Orders (CustomerId) VALUES (1);
+INSERT INTO OrderItems (OrderId, ItemId, Quantity) VALUES (1, 1, 3), (1, 2, 2);
