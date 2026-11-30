@@ -1,5 +1,5 @@
 <!DOCTYPE html>
-<!-- DO EXERCISES IN LAB8 VIDEO ON BRIGHTSPACE -- add css external sheet -->
+
 <html lang="en-ie">
 <head>
 	<meta charset="utf-8">
