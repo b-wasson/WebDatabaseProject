@@ -2,8 +2,9 @@ body{
     color: white;
     padding: 0px;
     margin: 0px;
-	background-color: #E0FFFF
+	background-color: #E0FFFF;
 }
+
 html{
     scroll-behavior: smooth;
 }
