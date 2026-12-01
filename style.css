@@ -1,0 +1,256 @@
+/* CSS FOR BODY */
+body{
+	color: white;
+    padding: 0px;
+    margin: 0px;
+	overflow-x: hidden; 
+	background-color: #E0FFFF;
+}
+html{
+    scroll-behavior: smooth;
+}
+
+/* HOME PAGE CSS */
+
+/* NAVIGATION BAR */
+/* Creates navigation bar at the top of the page where the height, width, colour and alignment is adjusted. Justify-content is used to align the items in the container and flex-start is used to line items at the start of the container */
+ .navBar {
+	color: black;    
+    width: 100%;
+    height: 85px;
+    background-color: white;
+    display: flex;
+    align-items: center;
+    justify-content: flex-start;
+}
+
+/* Navigation bar container for links inside */
+.navBarButtonsContainer {
+    display: flex;
+    align-items: center;
+    gap: 30px;     
+    padding-left: 20px;
+	text-decoration: none;
+}
+
+/* Creates buttons for the navigation bar */
+.navBarButtons {
+     font-size: 40px;
+     color: black;
+     cursor: pointer;
+        }
+
+/* Hover property where text will be black if you hover the mouse over it (and the text will not be underlined) */
+.navBarButtons:hover{
+	 color: black;
+	 text-decoration: none;
+        }
+
+/* The text changes to grey after visiting a page at least once */
+.navBarButtons:visited {
+    color: gray;       
+	text-decoration: none;
+}
+
+/* The text is blue when the link is active */
+.navBarButtons:active {
+    color: blue;       
+	text-decoration: none;
+}
+
+.homepageContainer {
+    display: flex;
+    height: 100vh; /* full screen height */
+}
+
+.homepageLeft {
+    width: 50%;
+    background-color: #E0FFFF;
+	display: flex;
+    align-items: center;
+    width: 100%;
+    gap: 30px;
+}
+
+.homepageLeft img {
+    width: 80%;
+    height: 100%;
+    display: block;
+}
+
+.homepageRight {
+    width: 50%;
+    background-color: #E0FFFF;
+	text-align: left;
+	color: #152238;
+	font-size: 35px;
+}
+
+.homepageRight p {
+	color: navy;
+	font-size: 25px;
+}
+
+.homepageH1 {
+	text-align: center;       
+    color: black;
+	font-family: Calibri;
+	font-size: 25px;
+    padding-left: 15px;
+    padding-top: 20px;
+}
+
+/* END OF HOME PAGE CSS */
+
+/* PRODUCT PAGE CSS */
+
+
+/* END OF PRODUCT PAGE CSS */
+
+/* INFO PAGE CSS */
+
+/* Adds a black background to the H1 text positioned at the top of the page */
+.infoH1 {
+	margin: 0;                 
+    padding: 20px;            
+    border-bottom: 3px solid #000;	
+    text-align: center;        
+    width: 100%;
+    color: white;
+	font-family: Arial;
+	background-color: black;
+}
+
+/* H2 text is set to the left, coloured black with adjusted size and padding to set the inner space of the element */
+.infoH2 {
+    text-align: left;        
+    color: black;
+	font-family: Calibri;
+	font-size: 25px;
+    padding-left: 15px;
+    padding-top: 20px;
+}
+
+/* Same style as infoH2 except aligns the text to the right of the page */
+.infoH2P2 {
+    margin-left: 85%;     
+    color: black;
+	font-family: Calibri;
+	font-size: 25px;
+    padding-left: 15px;
+    padding-top: 20px;
+}
+
+/* Aligns the text with the textbox underneath it (textBoxInfo3) using margin-left which controls the outer spacing of the element */
+.infoH2P3 {
+    margin-left: 43%;     
+    color: black;
+	font-family: Calibri;
+	font-size: 25px;
+    padding-left: 15px;
+    padding-top: 20px;
+}
+
+/* Creates a text box which contains informative text. It is aligned to the left of the page with a border. The background colour is a grey colour and overflow-wrap is used to prevent text from overflowing in the text box */
+.textBoxInfo {
+	width: 60%;
+	/* margin: 0 auto; */
+	display: flex;
+    justify-content: flex-start;
+	height: 250px;
+	padding: 10px;
+	text-align: left;
+	background-color: #808080;
+	border: 10px solid black;
+	font-size: 23px;
+	font-family: Helvetica;
+	overflow-wrap: break-word;
+	}
+	
+/* Creates a text box which contains informative text. It is aligned to the right of the page with a border. It is the same colour and style as textBoxInfo */
+.textBoxInfo2 {
+	
+    width: 50%;
+    float: right;
+	height: 230px;
+	border: 2px solid #000;
+	padding: 10px;
+	text-align: right;
+	background-color: #808080;
+	border: 10px solid black;
+	font-size: 23px;
+	font-family: Helvetica;
+	overflow-wrap: break-word;
+	margin-bottom: 50px;
+	}
+
+/* Creates a text box which contains informative text. It is aligned to the centre of the page with a border. It is the same colour and style as textBoxInfo and textBoxInfo2 */
+.textBoxInfo3 {
+	width: 50%;
+	margin: 0 auto;
+	height: 130px;
+	border: 2px solid #000;
+	padding: 10px;
+	text-align: center;
+	background-color: #808080;
+	border: 10px solid black;
+	font-size: 23px;
+	font-family: Helvetica;
+	overflow-wrap: break-word;
+	}	
+	
+/* Creates a text box which is identical to textBoxInfo3 in style */
+.textBoxInfo4 {
+	width: 50%;
+	margin: 0 auto;
+	height: 260px;
+	border: 2px solid #000;
+	padding: 10px;
+	text-align: center;
+	background-color: #808080;
+	border: 10px solid black;
+	font-size: 23px;
+	font-family: Helvetica;
+	overflow-wrap: break-word;
+	}	
+	
+/* This centres the image on the page */
+.imgInfo1 {
+	text-align: center;
+	border: 20px solid transparent;
+	
+}
+
+/* This aligns another image to the right using the float property. This also sets the width and height of the image */
+.aboutImage img {
+    float: right;
+	width: 500px;
+	height: 300px;
+}
+
+/* This aligns another image on the page to the left using the float property. This also sets the width and height of the image */
+.aboutImage2 img {
+    float: left;
+	width: 650px;
+	height: 260px;
+}
+
+/* Adds a footer to the page, positioned at the bottom, displaying simple text. It has a black background and is similar to the box at the top of the page. */
+.footerContainerInfo{
+    background-color: black;
+	margin: 0;                 
+    padding: 20px;            
+    border-bottom: 3px solid #000;	
+    text-align: left;        
+    width: 100%;
+    color: white;
+	font-family: Arial;
+       }
+	   
+/* END OF INFO PAGE CSS */
+
+/* FORM CSS */
+
+
+
+/* END OF FORM CSS */
