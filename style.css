@@ -38,13 +38,13 @@ html{
      font-size: 40px;
      color: black;
      cursor: pointer;
-}
+        }
 
 /* Hover property where text will be black if you hover the mouse over it (and the text will not be underlined) */
 .navBarButtons:hover{
 	 color: black;
 	 text-decoration: none;
-}
+        }
 
 /* The text changes to grey after visiting a page at least once */
 .navBarButtons:visited {
@@ -58,13 +58,11 @@ html{
 	text-decoration: none;
 }
 
-/* Adds a container for the home page to control elements inside it */
 .homepageContainer {
     display: flex;
-    height: 100vh;
+    height: 100vh; /* full screen height */
 }
 
-/* Left half of the home page (split into two) */
 .homepageLeft {
     width: 50%;
     background-color: #E0FFFF;
@@ -74,14 +72,12 @@ html{
     gap: 30px;
 }
 
-/* Adjusts the height, width and display of the image in the home page */
 .homepageLeft img {
     width: 80%;
     height: 100%;
     display: block;
 }
 
-/* Right half of the home page (split into two) */
 .homepageRight {
     width: 50%;
     background-color: #E0FFFF;
@@ -90,10 +86,18 @@ html{
 	font-size: 35px;
 }
 
-/* Adjusts the colour and font-size of the paragraph tag in homepageRight class */
 .homepageRight p {
 	color: navy;
 	font-size: 25px;
+}
+
+.homepageH1 {
+	text-align: center;       
+    color: black;
+	font-family: Calibri;
+	font-size: 25px;
+    padding-left: 15px;
+    padding-top: 20px;
 }
 
 /* END OF HOME PAGE CSS */
@@ -180,7 +184,7 @@ html{
 	margin-bottom: 50px;
 	}
 
-/* Creates a text box which contains informative text. It is aligned to the center of the page with a border. It is the same colour and style as textBoxInfo and textBoxInfo2 */
+/* Creates a text box which contains informative text. It is aligned to the centre of the page with a border. It is the same colour and style as textBoxInfo and textBoxInfo2 */
 .textBoxInfo3 {
 	width: 50%;
 	margin: 0 auto;
@@ -217,7 +221,7 @@ html{
 	
 }
 
-/* This aligns another image on the page to the right using the float property. This also sets the width and height of the image */
+/* This aligns another image to the right using the float property. This also sets the width and height of the image */
 .aboutImage img {
     float: right;
 	width: 500px;
@@ -231,7 +235,7 @@ html{
 	height: 260px;
 }
 
-/* Adds a footer to the page which is positioned on the bottom which displays simple text. It is a black background and is similar to the box at the top of the page. */
+/* Adds a footer to the page, positioned at the bottom, displaying simple text. It has a black background and is similar to the box at the top of the page. */
 .footerContainerInfo{
     background-color: black;
 	margin: 0;                 
