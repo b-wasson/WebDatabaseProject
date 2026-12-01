@@ -249,6 +249,106 @@ html{
 	   
 /* END OF INFO PAGE CSS */
 
+/* The below if the the page 2 product list */
+/* It heavily refrences Medium.coms CSS Product list tutorial */
+.productList {
+    display: grid;
+    grid-template-columns: 1fr;
+    gap: 20px;
+}
+
+.productCard {
+    width: 150px;
+    height: 250px;
+    border: 1px solid var(--border-button);
+    border-radius: 5px;
+    padding: 15px;
+    box-shadow: 0px 4px 10px rgba(0, 0, 0, 0.1);
+    background-color: var(--white);
+    display: flex;
+    flex-direction: column;
+}
+
+img {
+    width: 100%;
+    height: 130px;
+    align-items: center;
+}
+
+
+.productDetails {
+    color: black;
+}
+
+.productButtons {
+    display: flex;
+    justify-content: center;
+    padding: 3px;
+    font-weight: bold;
+    border-radius: 50px;
+    width: 145px;
+    cursor: pointer;
+    font-size: 8px;
+    margin-right: 5px;
+    align-items: center;
+}
+
+.buttonCart {
+    background-color: gray;
+     color: whitesmoke;
+    border: 1px solid;
+}
+
+.buttonBuy {
+    background-color:green;
+    color: whitesmoke;
+    border: none;
+}
+
+.buttonCart:hover {
+   box-shadow: 0px 4px 10px var(--hover);
+}
+
+.buttonBuy:hover {
+   box-shadow: 0px 4px 10px var(--hover);
+}
+
+@media (min-width: 450px) {
+    .productList {
+        grid-template-columns: 1fr 1fr;
+    }
+}
+
+@media (min-width: 768px) {
+    .productList {
+        grid-template-columns: 1fr 1fr 1fr;
+    }
+    body {
+      font-size: 9px;
+    }
+    .productCard {
+        width: 190px;
+        height: 279px;
+    }
+    .detailName {
+        font-size: 13px;
+    }
+    .detailDescription {
+        line-height: 17px;
+        font-size: 10px;
+    }
+    .productButtons {
+        font-size: 10px;
+        width: 180px;
+    }
+}
+
+@media (min-width: 992px) {
+    .productList {
+        grid-template-columns: 1fr 1fr 1fr 1fr 1fr;
+    }
+}
+
 /* FORM CSS */
 
 
