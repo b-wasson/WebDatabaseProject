@@ -15,22 +15,24 @@ if (isset($_POST['register'])) {
     $retype_password = $_POST['retype_password'];
     $email = $_POST['email'];
 
-    // Check passwords
+    // Check passwords if they match
     if ($password != $retype_password) {
 
+        // Prints Error
         echo "<h2>Registration Error</h2>";
         echo "<p>Passwords do not match. Please go back and try again.</p>";
 
     } else {
 
-        // Connect to database
+        // Connects to database
         $conn = mysqli_connect("localhost", "root", "", "storedb");
 
+        // Does not Connect
         if (!$conn) {
             die("Connection failed: " . mysqli_connect_error());
         }
 
-        // Insert into customer table
+        // Inserts Data into customer table
         $sql = "INSERT INTO customer (Name, Email, Password)
                 VALUES ('$username', '$email', '$password')";
 
