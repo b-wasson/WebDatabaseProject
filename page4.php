@@ -65,11 +65,7 @@
             }
             $result->free();
             $conn->close();
-        ?>
-        
-
-        
-
+        ?>     
     </body>
 
 </html>
