@@ -21,19 +21,41 @@ if (isset($_POST['register'])) {
         echo "<h2>Registration Error</h2>";
         echo "<p>Passwords do not match. Please go back and try again.</p>";
 
-    } else {   
+    } else {
 
-        echo "<h2>Registration Successful</h2>";
+        // Connect to database
+        $conn = mysqli_connect("localhost", "root", "", "storedb");
 
-        echo "<ul>";
-        echo "<li><strong>Username:</strong> $username</li>";
-        echo "<li><strong>Password:</strong> $password</li>";
-        echo "<li><strong>Re-type Password:</strong> $retype_password</li>";
-        echo "<li><strong>Email:</strong> $email</li>";
-        echo "</ul>";
+        if (!$conn) {
+            die("Connection failed: " . mysqli_connect_error());
+        }
+
+        // Insert into customer table
+        $sql = "INSERT INTO customer (Name, Email, Password)
+                VALUES ('$username', '$email', '$password')";
+
+        if (mysqli_query($conn, $sql)) {
+
+            echo "<h2>Registration Successful</h2>";
+
+            echo "<ul>";
+            echo "<li><strong>Username:</strong> $username</li>";
+            echo "<li><strong>Password:</strong> $password</li>";
+            echo "<li><strong>Re-type Password:</strong> $retype_password</li>";
+            echo "<li><strong>Email:</strong> $email</li>";
+            echo "</ul>";
+
+        } else {
+
+            echo "<h2>Database Error</h2>";
+            echo "<p>" . mysqli_error($conn) . "</p>";
+        }
+
+        mysqli_close($conn);
     }
 
 } else {
+
     echo "<p>Form has not been submitted.</p>";
 }
 
