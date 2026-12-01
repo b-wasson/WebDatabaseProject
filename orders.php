@@ -1,47 +1,50 @@
+<?php
+
+$conn = new mysqli("localhost", "root", "", "storedb");
+
+if($conn->connect_error)
+{
+    die("Connection failed");
+}
+
+?>
+
 <!DOCTYPE html>
-<html lang="en">
+<html>
 <head>
-    <meta charset="UTF-8">
     <title>Order Lookup</title>
 </head>
 <body>
 
-  <?php
-$host = "localhost";
-$user = "root";
-$pass = "";
-$dbName = "storedb";
-
-$conn = new mysqli($host, $user, $pass, $dbName);
-
-if ($conn->connect_error) {
-    die("Database connection failed: " . $conn->connect_error);
-}
-?>
-
 <h1>Order Lookup</h1>
+
+<form method="GET">
+    Order ID:
+    <input type="number" name="orderID">
+    <input type="submit" value="Search">
+</form>
 
 <?php
 
-if(isset($_GET["orderID"])) {
+if(isset($_GET["orderID"]))
+{
+    $orderID = $_GET["orderID"];
 
-    $id = $_GET["orderID"];
-
-    $sql = "SELECT * FROM orders WHERE OrderId='$id'";
+    $sql = "SELECT * FROM orders WHERE OrderId = $orderID";
 
     $result = $conn->query($sql);
 
-    if($result && $result->num_rows > 0) {
-
+    if($result && $result->num_rows > 0)
+    {
         echo "<table border='1'>";
-        echo "<tr>";
-        echo "<th>Order ID</th>";
-        echo "<th>Customer ID</th>";
-        echo "<th>Order Date</th>";
-        echo "</tr>";
+        echo "<tr>
+                <th>Order ID</th>
+                <th>Customer ID</th>
+                <th>Order Date</th>
+              </tr>";
 
-        while($row = $result->fetch_assoc()) {
-
+        while($row = $result->fetch_assoc())
+        {
             echo "<tr>";
             echo "<td>".$row["OrderId"]."</td>";
             echo "<td>".$row["CustomerId"]."</td>";
@@ -51,44 +54,14 @@ if(isset($_GET["orderID"])) {
 
         echo "</table>";
     }
-    else {
-        echo "<p>No order found.</p>";
+    else
+    {
+        echo "No order found.";
     }
-}
-else {
-?>
-
-<form action="orders.php" method="GET">
-
-    <label for="orderID">Select Order:</label>
-
-    <select name="orderID" id="orderID">
-
-    <?php
-
-    $result = $conn->query(
-        "SELECT OrderId FROM orders ORDER BY OrderId"
-    );
-
-    while($row = $result->fetch_assoc()) {
-
-        $id = $row["OrderId"];
-
-        echo "<option value='$id'>$id</option>";
-    }
-
-    ?>
-
-    </select>
-
-    <input type="submit" value="Get Details">
-
-</form>
-
-<?php
 }
 
 $conn->close();
+
 ?>
 
 </body>
