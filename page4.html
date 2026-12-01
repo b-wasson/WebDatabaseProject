@@ -1,11 +1,12 @@
 <!DOCTYPE html>
-<html lang="en">
+<html lang="en-ie">
 <head>
-    <meta charset="UTF-8">
-    <title>Registration Form</title>
+    <meta charset="utf-8">
+    <title>Groups 13 Store - Order Lookup</title>
+    <link rel="stylesheet" href="style.css">
 </head>
 <body>
-   <!-- Adds a navigation bar -->
+	<!-- Adds a navigation bar -->
 		<div class="navBar">
         <a href="index.html">
         </a>
@@ -17,57 +18,39 @@
 			<a id="formPage" class="navBarButtons" href="page4.html">Form</a>
         </div>
     </div>
-  
-	<!-- PHP File for Form Submission -->
-    <h2>Registration Form</h2>
+	
+    <h1>Look Up Orders</h1>
+
+    <a href="page4.php">Search Orders</a>
+
+	<h1>Customer Registration</h1>
 
     <form action="register.php" method="POST">
 
         <label for="username">Username:</label><br>
-        <input type="text" id="username" name="username" required>
-        <br><br>
-
-        <label for="password">Password:</label><br>
-        <input type="password" id="password" name="password" required>
-        <br><br>
-
-        <label for="retype_password">Re-type Password:</label><br>
-        <input type="password" id="retype_password" name="retype_password" required>
-        <br><br>
-
-        <label for="order_id">Order ID:</label><br>
-        <input type="text" id="orderID" name="orderID" required>
-        <br><br>
-
-        <label for="address">Address:</label><br>
-        <input type="text" id="address" name="address">
-        <br><br>
-
-        <label for="city">Country:</label><br>
-        <input type="text" id="country" name="country">
-        <br><br>
-
-        <label for="country">Continent:</label><br>
-        <select id="continent" name="continent">
-            <option value="Ireland">Europe</option>
-            <option value="United Kingdom">North America</option>
-            <option value="United States">South America</option>
-            <option value="Canada">Asia</option>
-            <option value="Australia">Africa</option>
-        </select>
+        <input
+            type="text"
+            id="username"
+            name="username"
+            required>
         <br><br>
 
         <label for="email">Email:</label><br>
-        <input type="email" id="email" name="email" required>
+        <input
+            type="email"
+            id="email"
+            name="email"
+            required>
         <br><br>
 
-        <input type="checkbox" id="offers" name="offers" value="yes">
-        <label for="offers">Subscription to offers by email</label>
-        <br><br>
-      
-        <input type="submit" name="register" value="Register">
-			
+        <input
+            type="submit"
+            name="register"
+            value="Register">
+
     </form>
+
 
 </body>
 </html>
+
