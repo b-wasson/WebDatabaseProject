@@ -8,7 +8,7 @@
     </head> 
 
     <body>
-        <h1>Look Up Orders !!!</h1>
+        <h1 style="color: navy;">Look Up Orders !!!</h1>
         <?php
             $host = "localhost";
             $user = "root";
@@ -42,7 +42,7 @@
             echo "</table>";
           }  else{
         ?>
-            <h1>Please select your order ID from the drop down list below:</h1> 
+            <h1 style="color: navy;">Please select your order ID from the drop-down list below:</h1> 
             <form action="page4.php" method="GET">
             <select name="orderID" id="orderID" tabindex="1" autofocus="autofocus"> 
             <option value=""></option>
