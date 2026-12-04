@@ -7,7 +7,7 @@
         <title> Groups 13 Store - Order Lookups </title>
     </head> 
 
-    <body>
+    <body style="background-color: black;">
         <h1 style="color: navy;">Look Up Orders !!!</h1>
         <?php
             $host = "localhost";
