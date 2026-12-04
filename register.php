@@ -20,7 +20,7 @@ if (isset($_POST['register'])) {
 
         // Prints Error
         echo "<h2>Registration Error</h2>";
-        echo "<p>Passwords do not match. Please go back and try again.</p>";
+        echo "<p>Passwords do not match. Please try again.</p>";
 
     } else {
 
