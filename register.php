@@ -41,7 +41,13 @@ if (isset($_POST['register'])) {
             echo "<h2>Registration Successful</h2>";
 
             echo "<ul>";
-            $customerID = mysqli_insert_id($conn);
+            $result = mysqli_query(
+                $conn,
+                    "SELECT CustomerId FROM customer WHERE Email='$email'"
+                );
+
+            $row = mysqli_fetch_assoc($result);
+            $customerID = $row['CustomerId'];
             echo "<li><strong>Username:</strong> $username</li>";
             echo "<li><strong>Password:</strong> $password</li>";
             echo "<li><strong>Re-type Password:</strong> $retype_password</li>";
