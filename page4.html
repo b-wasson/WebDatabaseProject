@@ -58,6 +58,38 @@
 
     </form>
 
+	<h1 style="color: navy;">Create Order</h2>
+
+		<form action="createOrder.php" method="POST">
+
+    <label for="customerID">Customer ID:</label>
+    <input type="number" id="customerID" name="customerID" required>
+
+    <br /><br />
+
+    <label for="itemID">Item:</label>
+    <select id="itemID" name="itemID">
+
+        <option value="1">Bananas (€1.99)</option>
+        <option value="2">Apples (€2.49)</option>
+        <option value="3">Silver Star Necklace (€60.00)</option>
+        <option value="4">Purple Crystal Necklace (€61.99)</option>
+        <option value="5">Silver Star Ring (€99.99)</option>
+        <option value="6">Set of 3 Rings (€120.00)</option>
+
+    </select>
+
+    <br><br>
+
+    <label for="quantity">Quantity:</label>
+    <input type="number" id="quantity" name="quantity"
+           min="1" value="1" required>
+
+    <br><br>
+
+    <input type="submit" value="Place Order">
+
+</form>
 
 </body>
 </html>
