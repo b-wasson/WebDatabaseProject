@@ -41,6 +41,7 @@ if (isset($_POST['register'])) {
             echo "<h2>Registration Successful</h2>";
 
             echo "<ul>";
+            echo "<li><strong>Customer ID:</strong> $customerID</li>";
             echo "<li><strong>Username:</strong> $username</li>";
             echo "<li><strong>Password:</strong> $password</li>";
             echo "<li><strong>Re-type Password:</strong> $retype_password</li>";
