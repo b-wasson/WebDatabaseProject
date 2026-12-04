@@ -6,7 +6,7 @@
         <meta charset="UTF-8">
         <title> Groups 13 Store - Order Lookups </title>
     </head> 
-
+        
     <body style="background-color: black;">
         <h1 style="color: navy;">Look Up Orders !!!</h1>
         <?php

@@ -20,9 +20,17 @@
     </div>
 	
     <h1 style="color: navy;">Look Up Orders</h1>
+        <form action="page4.php" method="GET">
 
-    <a href="page4.php">Search Orders</a>
-
+            <label for="orderID" style="color: navy;">Order ID:</label>
+            <input type="number" id="orderID" name="orderID" min="1" required>
+        
+            <br><br>
+        
+            <input type="submit" value="Search Orders">
+        
+        </form>
+        
 	<h1 style="color: navy;">Customer Registration</h1>
 
     <form action="register.php" method="POST">
