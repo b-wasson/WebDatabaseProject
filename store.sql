@@ -30,7 +30,27 @@ CREATE TABLE OrderItems (
     FOREIGN KEY (ItemId) REFERENCES Items(id)
 );
 
-INSERT INTO Customer (Name, Email) VALUES ('Test User', 'test@example.com');
-INSERT INTO items (name, price) VALUES ('Bananas', 1.99), ('Apples', 2.49), ('Silver Star Necklace', 60.00), ('Purple Crystal Necklace', 61.99), ('Silver Star Ring', 99.99), ('Set of 3 Rings', 120.00);
-INSERT INTO Orders (CustomerId) VALUES (1);
-INSERT INTO OrderItems (OrderId, ItemId, Quantity) VALUES (1, 1, 3), (1, 2, 2);
+
+LOAD DATA INFILE 'C:/xampp/htdocs/project/customers.csv'
+INTO TABLE Customer
+FIELDS TERMINATED BY ',' ENCLOSED BY '"'
+LINES TERMINATED BY '\r\n'
+IGNORE 1 LINES;
+
+LOAD DATA INFILE 'C:/xampp/htdocs/project/items.csv'
+INTO TABLE Items
+FIELDS TERMINATED BY ',' ENCLOSED BY '"'
+LINES TERMINATED BY '\r\n'
+IGNORE 1 LINES;
+
+LOAD DATA INFILE 'C:/xampp/htdocs/project/orders.csv'
+INTO TABLE Orders
+FIELDS TERMINATED BY ',' ENCLOSED BY '"'
+LINES TERMINATED BY '\r\n'
+IGNORE 1 LINES;
+
+LOAD DATA INFILE 'C:/xampp/htdocs/project/orderitems.csv'
+INTO TABLE OrderItems
+FIELDS TERMINATED BY ',' ENCLOSED BY '"'
+LINES TERMINATED BY '\r\n'
+IGNORE 1 LINES;
